@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="description" content="Portofolio junior software engineer dengan keahlian design dan editing foto/video. Lihat karya terbaru saya di sini!">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Nama Anda">
+    <meta name="keywords" content="software engineer, portfolio, web developer, ui ux design, photo editing, video editing, junior developer, laravel, react">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="{{ url()->current() }}">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:title" content="Portofolio | Junior Software Engineer & Multimedia Designer">
+    <meta property="og:description" content="Portofolio junior software engineer dengan keahlian design dan editing foto/video.">
+    <meta property="og:image" content="{{ asset('images/og-image.jpg') }}">
+    <meta property="og:url" content="{{ url()->current() }}">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Portofolio | Junior Software Engineer">
+    <meta name="twitter:description" content="Portofolio junior software engineer dengan keahlian design dan editing foto/video.">
+    <meta name="twitter:image" content="{{ asset('images/og-image.jpg') }}">
+    
+    <title>Portofolio | Junior Software Engineer & Multimedia Designer</title>
+    
+    <!-- JSON-LD untuk Person -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Budi Santoso",
+        "alternateName": "Budidev",
+        "jobTitle": "Junior Software Engineer & Multimedia Designer",
+        "url": "{{ url('/') }}",
+        "sameAs": [
+            "https://linkedin.com/in/budisantoso",
+            "https://github.com/budisantoso",
+            "https://instagram.com/budisantoso",
+            "https://twitter.com/budisantoso"
+        ],
+        "email": "hello@budisantoso.dev",
+        "image": "{{ asset('images/profile.jpg') }}",
+        "description": "Junior software engineer dengan passion di bidang design dan editing foto/video. Menggabungkan koding dan kreativitas untuk menciptakan solusi digital yang menarik.",
+        "knowsAbout": ["Laravel", "React", "PHP", "JavaScript", "UI/UX Design", "Figma", "Adobe Photoshop", "Adobe Premiere Pro", "CapCut"],
+        "worksFor": {
+            "@type": "Organization",
+            "name": "Freelance"
+        },
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universitas Teknologi Digital"
+        }
+    }
+    </script>
+    
+    <!-- Preconnect untuk Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+    
+    <!-- JavaScript dengan defer -->
+    <script src="{{ asset('js/main.js') }}" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="{{ route('home') }}" class="logo">Portofolio<span>.</span></a>
+                <button class="mobile-menu-btn" aria-label="Menu navigasi" aria-expanded="false">
+                    <span class="hamburger"></span>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="#home">Beranda</a></li>
+                    <li><a href="#about">Tentang</a></li>
+                    <li><a href="#portfolio">Portofolio</a></li>
+                    <li><a href="#testimonials">Testimoni</a></li>
+                    <li><a href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    
+    <main>
+        @yield('content')
+    </main>
+    
+    @include('partials.footer')
+</body>
+</html>

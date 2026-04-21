@@ -1,0 +1,7 @@
+User-agent: *
+Disallow:
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/
+
+Sitemap: https://domainanda.com/sitemap.xml
